@@ -1,0 +1,208 @@
+/* ---------- GLOBAL ---------- */
+
+body{
+font-family:'Segoe UI', Arial, sans-serif;
+margin:0;
+background:linear-gradient(135deg,#eef5f2,#e9f3ff);
+color:#333;
+}
+
+/* ---------- HEADER ---------- */
+
+.header{
+background:#2f7d4f;
+padding:15px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:white;
+box-shadow:0 3px 8px rgba(0,0,0,0.15);
+}
+
+.logo{
+font-size:22px;
+font-weight:700;
+}
+
+.nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-weight:500;
+transition:0.2s;
+}
+
+.nav a:hover{
+opacity:0.8;
+}
+
+/* ---------- CARDS ---------- */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+padding:30px;
+}
+
+.card{
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 8px 18px rgba(0,0,0,0.12);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+box-shadow:0 15px 30px rgba(0,0,0,0.18);
+}
+
+.card img{
+width:100%;
+height:170px;
+object-fit:cover;
+}
+
+.card-body{
+padding:15px;
+}
+
+.card-title{
+font-size:18px;
+font-weight:600;
+}
+
+.card-text{
+font-size:14px;
+color:#666;
+margin:6px 0;
+}
+
+.price{
+color:#2f7d4f;
+font-weight:bold;
+margin-top:5px;
+}
+
+/* ---------- BUTTON ---------- */
+
+.btn{
+display:inline-block;
+background:#2f7d4f;
+color:white;
+padding:10px 16px;
+border-radius:6px;
+text-decoration:none;
+margin-top:10px;
+transition:0.2s;
+}
+
+.btn:hover{
+background:#1e5c38;
+transform:translateY(-2px);
+}
+
+/* ---------- FORMS ---------- */
+
+.form-box{
+width:420px;
+margin:60px auto;
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.form-box h2{
+text-align:center;
+margin-bottom:20px;
+color:#2f7d4f;
+}
+
+input,select{
+width:100%;
+padding:10px;
+margin-top:6px;
+margin-bottom:15px;
+border:1px solid #ccc;
+border-radius:6px;
+}
+
+input:focus,select:focus{
+outline:none;
+border-color:#2f7d4f;
+box-shadow:0 0 4px rgba(47,125,79,0.4);
+}
+
+/* ---------- TABLE ---------- */
+
+.table{
+width:90%;
+margin:40px auto;
+border-collapse:collapse;
+background:white;
+box-shadow:0 6px 15px rgba(0,0,0,0.1);
+}
+
+.table th{
+background:#2f7d4f;
+color:white;
+padding:12px;
+}
+
+.table td{
+padding:12px;
+border-bottom:1px solid #eee;
+text-align:center;
+}
+
+.cancel-btn{
+background:#e53935;
+color:white;
+padding:6px 12px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+.cancel-btn:hover{
+background:#c62828;
+}
+
+/* ---------- WALLET ---------- */
+
+.wallet-box{
+width:320px;
+margin:100px auto;
+background:white;
+padding:25px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 8px 18px rgba(0,0,0,0.12);
+}
+
+.wallet-amount{
+font-size:34px;
+color:#2f7d4f;
+margin-top:10px;
+font-weight:bold;
+}
+
+/* ---------- PAYMENT METHODS ---------- */
+
+.methods label{
+display:block;
+padding:10px;
+margin-bottom:8px;
+border:1px solid #ddd;
+border-radius:6px;
+cursor:pointer;
+transition:0.2s;
+background:#fafafa;
+}
+
+.methods label:hover{
+background:#eef6f1;
+border-color:#2f7d4f;
+}
